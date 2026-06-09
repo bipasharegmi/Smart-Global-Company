@@ -1,0 +1,41 @@
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-globe {
+  border-radius: 50%;
+  box-shadow: var(--shadow);
+}
+
+.globe-svg {
+  display: block;
+}
+
+.logo-small .globe-svg { width: 48px; height: 48px; }
+.logo-medium .globe-svg { width: 80px; height: 80px; }
+.logo-large .globe-svg { width: 120px; height: 120px; }
+
+.logo-text {
+  text-align: center;
+}
+
+.logo-name-en {
+  display: block;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--accent-dark);
+  letter-spacing: 0.02em;
+}
+
+.logo-name-jp {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.logo-large .logo-name-en { font-size: 1.25rem; }
+.logo-large .logo-name-jp { font-size: 0.85rem; }
